@@ -1,4 +1,4 @@
-# Test results — Migraine Diary BD (factory run #469, 2026-11-28 15:00 slot)
+# Test results — Migraine Diary BD (factory run #473, 2026-11-28 15:00 slot)
 
 ## Unit tests (Node, no deps)
 - Command: `node tests/test.js`
